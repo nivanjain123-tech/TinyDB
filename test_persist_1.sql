@@ -1,0 +1,3 @@
+CREATE TABLE PersistTable(id INT, val DOUBLE);
+INSERT INTO PersistTable VALUES(1, 100.5);
+INSERT INTO PersistTable VALUES(2, 200.5);

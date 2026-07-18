@@ -1,0 +1,7 @@
+SELEC *;
+INSERT INTO;
+CREATE TABL;
+DELETE;
+FROM;
+SELECT * FROM missing_table;
+INSERT INTO Student VALUES (1, 2, 3);
